@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter and Colab
+.ipynb_checkpoints/
+
+# Generated models and experiment artifacts
+*.h5
+*.keras
+*.hdf5
+*.pkl
+*.joblib
+logs/
+runs/
+checkpoints/
+
+# Datasets and externally downloaded model files
+data/
+datasets/
+CK+48/
+shape_predictor_68_face_landmarks.dat
+
+# Local Colab / Google Drive sync files
+photo.jpg
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
